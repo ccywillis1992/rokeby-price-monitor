@@ -1,3 +1,4 @@
 timestamp,product_id,regular_price,original_price,promotion_total_price,promotion_quantity,promotion_unit_price,promotion_description,promotion_validity,availability,extraction_status,error_message
 2026-12-21T16:45:17.570019+00:00,101839625,32.0,32.0,54.0,2,27.0,2件$54 $54/2；數量有限，售完即止,UNKNOWN,UNKNOWN,OK,
 2026-12-21T16:46:17.081760+00:00,101839625,32.0,32.0,54.0,2,27.0,2件$54 $54/2；數量有限，售完即止,UNKNOWN,UNKNOWN,OK,
+2026-12-22T13:35:25.312941+00:00,101839625,32.0,32.0,54.0,2,27.0,2件$54 $54/2；數量有限，售完即止,UNKNOWN,UNKNOWN,OK,
